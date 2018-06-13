@@ -49,7 +49,7 @@ Contains fragment of text:
 ### Mining
 
 * Any pool +2
-* Popular pool (gos.cx, angrypool, arcpool,..) +2
+* Popular pool (gos.cx, angrypool, arcpool,..) +4
 * Explorer +4
 
 * Github, Gitlab +4
