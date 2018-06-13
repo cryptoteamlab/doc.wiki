@@ -59,7 +59,7 @@ Contains fragment of text:
 
 * Contains image +4
 
-* languages: russian, german, ukranian, polish, turkish, japanese, italian, spanish, arabic
+* languages: russian, german, ukranian, polish, turkish, japanese, italian, spanish, arabic +1
   - list of languages will be extended
 
 * Any link +1
