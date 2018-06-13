@@ -30,15 +30,21 @@ Contains fragment of text:
 * "roadmap" +1
 * ".pdf" +4
   - reference to whitepaper or other similar documents
-* "idea" +1
+* "idea", "how it works" +1
 * "premine" +1
 * "algo" +1
-* "block time" +1
+* "block time", "coinname", "ticker" +1
 * "reward" +1
+* "setup guide" +1
 * "xx%" +1
   - ususaly used for information about ROI, premine and other
 * "Qx" +1
+* "Qx" >=3 +1
   - examples "Q1" "Q2" "Q3" "Q4" - Quarters in roadmap
+* "(planned)" +1
+* "(completed)" +1
+* "(completed)" >=3 +1
+* "(completed)" >=5 +1
 
 ### Mining
 
@@ -46,12 +52,15 @@ Contains fragment of text:
 * Popular pool (gos.cx, angrypool, arcpool,..) +2
 * Explorer +4
 
-* Github +2
-* Github/releases +2
+* Github, Gitlab +4
+* Github/releases, Gitlab/releases +2
 
 ### Decoration
 
 * Contains image +4
+
+* languages: russian, german, ukranian, polish, turkish, japanese, italian, spanish, arabic
+  - list of languages will be extended
 
 * Any link +1
 * Count any link >=3 +1
@@ -82,4 +91,4 @@ Criteria of exchanges, MN, premine and etc.
 * Coin Index +10
   - example Coinmarketcap
 
-Remark: only for direct adresses with coin name, example "https://wallet.crypto-bridge.org/market/BRIDGE.SPD_BRIDGE.BTC"(изменено)
+Remark: only for direct adresses with coin name, example https://wallet.crypto-bridge.org/market/BRIDGE.SPD_BRIDGE.BTC
