@@ -46,12 +46,14 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | Quark       |     | ASIC |     | NiceHash |
 | Qubit       |     | ASIC |     | NiceHash |
 | Sia, Siacoin |    | ASIC |     |          |
-| Argon2*     |     |      | CPU |          |
+| Argon2      |     |      | CPU |          |
+| Argon2d     |     |      | CPU |          |
 | BibleHash   |     |      | CPU |          |
 | BurgerHash  |     |      | CPU |          |
-| BurgerHashv2 |     |      | CPU |          |
+| *BurgerHashv2->BurgerHash* |     |      | CPU |          |
 | POBh        |     |      | CPU |          |
-| SDKPGAB     |     |      | CPU |          |
+| *SDKPGAB->BurgerHash* |     |      | CPU |          |
+| Argon2i     | GPU |      | CPU |          |
 | Lyra2h      | GPU |      | CPU |          |
 | Balloon     | GPU |      | CPU |          |
 | Yescrypt*   | GPU |      | CPU |          |
@@ -69,6 +71,4 @@ For discussion use discord: https://discord.gg/ZcXecvA
 Remark:
 - CryptoNight, Pascal, etc - not GPU becouse not effective for him. Need using ASIC.
 - Equihash, Ethash/DaggerHashimoto has ASIC, but at this moment ASICs not in very active works.
-
-
 
