@@ -1,0 +1,72 @@
+
+# Algorithms
+
+List of algorithms using when auto clculating rating, filter and reports by CryptoTeam.
+
+Rule of auto rating: https://github.com/cryptoteamlab/doc/wiki/rules-auto-forum
+
+For discussion use discord: https://discord.gg/ZcXecvA
+
+| Algo        | GPU | ASIC | CPU | NiceHash |
+| ----        | --- | ---- | --- | -------- |
+| Equihash    | GPU |      |     | NiceHash |
+| Ethash      | GPU |      |     | NiceHash |
+| DaggerHashimoto | GPU |  |     | NiceHash |
+| Blake2s     | GPU |      |     | NiceHash |
+| c11         | GPU |      |     |          |
+| CryptoNight-V7 | GPU |    |     | NiceHash |
+| CryptoNight-Fast | GPU | |     |          |
+| CryptoNight-Heavy | GPU | |    |          |
+| CryptoNight-* | GPU |    |     |          |
+| Keccak      | GPU |      |     |          |
+| Lyra2REv2   | GPU |      |     |          |
+| Lyra2v2     | GPU |      |     | NiceHash |
+| Lyra2z      | GPU |      |     | NiceHash |
+| Neoscrypt   | GPU |      |     | NiceHash |
+| phi         | GPU |      |     |          |
+| Phi1612     | GPU |      |     |          |
+| Tribus      | GPU |      |     |          |
+| x16*        | GPU |      |     |          |
+| Xevan       | GPU |      |     |          |
+| SHA256      |     | ASIC |     | NiceHash |
+| Blacke256r8 |     | ASIC |     |          |
+| Blacke256r14 |    | ASIC |     |          |
+| Blake2b     |     | ASIC |     |          |
+| CryptoNight |     | ASIC |     | NiceHash |
+| Decred      |     | ASIC |     |          |
+| x11         |     | ASIC |     | NiceHash |
+| x11Ghost    |     | ASIC |     | NiceHash |
+| x13         |     | ASIC |     | NiceHash |
+| x15         |     | ASIC |     | NiceHash |
+| Scrypt      |     | ASIC |     | NiceHash |
+| Skein       |     | ASIC |     |          |
+| Lbry        |     | ASIC |     |          |
+| Nist5       |     | ASIC |     | NiceHash |
+| Pascal      |     | ASIC |     |          |
+| Quark       |     | ASIC |     | NiceHash |
+| Qubit       |     | ASIC |     | NiceHash |
+| Sia, Siacoin |    | ASIC |     |          |
+| Argon2*     |     |      | CPU |          |
+| Balloon     |     |      | CPU |          |
+| BibleHash   |     |      | CPU |          |
+| BurgerHash  |     |      | CPU |          |
+| POBh        |     |      | CPU |          |
+| SDKPGAB     |     |      | CPU |          |
+| Yescrypt*   |     |      | CPU |          |
+
+| Unknow |
+| ------ |
+| Lyra2RE|
+| WhirlpoolX |
+| Axiom |
+| ScryptJaneNf16 |
+| Blacke256r8vnl |
+| Hodl |
+| Skunk |
+
+Remark:
+- CryptoNight, Pascal, etc - not GPU becouse not effective for him. Need using ASIC.
+- Equihash, Ethash/DaggerHashimoto has ASIC, but at this moment ASICs not in very active works.
+
+
+
