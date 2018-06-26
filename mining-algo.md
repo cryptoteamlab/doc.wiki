@@ -47,12 +47,14 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | Qubit       |     | ASIC |     | NiceHash |
 | Sia, Siacoin |    | ASIC |     |          |
 | Argon2*     |     |      | CPU |          |
-| Balloon     |     |      | CPU |          |
 | BibleHash   |     |      | CPU |          |
 | BurgerHash  |     |      | CPU |          |
+| BurgerHashv2 |     |      | CPU |          |
 | POBh        |     |      | CPU |          |
 | SDKPGAB     |     |      | CPU |          |
-| Yescrypt*   |     |      | CPU |          |
+| Lyra2h      | GPU |      | CPU |          |
+| Balloon     | GPU |      | CPU |          |
+| Yescrypt*   | GPU |      | CPU |          |
 
 | Unknow |
 | ------ |
