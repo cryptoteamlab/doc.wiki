@@ -2,6 +2,8 @@
 
 This raiting using by CryptoTeam.
 
+**Raiting in active development. This document only alpha version of rules as an example of how the rating works.**
+
 **This rating is for initial evaluation only.**
 
 The rating will be automatically calc and will allow, among other things, to track changes in the work on the coin.
