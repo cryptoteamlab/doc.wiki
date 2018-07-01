@@ -59,15 +59,15 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | Balloon     | GPU |      | CPU |          |
 | Yescrypt*   | GPU |      | CPU |          |
 
-| Unknow | Nicehash |
-| ------ | -------- |
-| Lyra2RE | Nicehash |
-| WhirlpoolX | Nicehash |
-| Axiom | Nicehash |
-| ScryptJaneNf16 | Nicehash |
-| Blacke256r8vnl | Nicehash |
-| Hodl | Nicehash |
-| Skunk | Nicehash |
+| Algo | Unknow GPU/ASIC/CPU | Nicehash |
+| ------ | - | -------- |
+| Lyra2RE | | Nicehash |
+| WhirlpoolX | | Nicehash |
+| Axiom | | Nicehash |
+| ScryptJaneNf16 | | Nicehash |
+| Blacke256r8vnl | | Nicehash |
+| Hodl | | Nicehash |
+| Skunk | | Nicehash |
 
 Remark:
 - CryptoNight, Pascal, etc - not GPU becouse not effective for him. Need using ASIC.
