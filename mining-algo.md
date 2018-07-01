@@ -16,7 +16,7 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | c11         | GPU |      |     |          |
 | CryptoNight-V7 | GPU |    |     | NiceHash |
 | CryptoNight-Fast | GPU | |     |          |
-| CryptoNight-Heavy | GPU | |    |          |
+| CryptoNight-Heavy | GPU | |    | NiceHash |
 | CryptoNight-* | GPU |    |     |          |
 | Keccak      | GPU |      |     |          |
 | Lyra2REv2   | GPU |      |     |          |
@@ -26,11 +26,12 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | phi         | GPU |      |     |          |
 | Phi1612     | GPU |      |     |          |
 | Tribus      | GPU |      |     |          |
-| x16*        | GPU |      |     |          |
+| x16r        | GPU |      |     | NiceHash |
+| x16, x16s   | GPU |      |     |          |
 | Xevan       | GPU |      |     |          |
 | SHA256      |     | ASIC |     | NiceHash |
-| Blacke256r8 |     | ASIC |     |          |
-| Blacke256r14 |    | ASIC |     |          |
+| Blacke256r8 |     | ASIC |     | NiceHash |
+| Blacke256r14 |    | ASIC |     | NiceHash |
 | Blake2b     |     | ASIC |     |          |
 | CryptoNight |     | ASIC |     | NiceHash |
 | Decred      |     | ASIC |     |          |
@@ -58,15 +59,15 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | Balloon     | GPU |      | CPU |          |
 | Yescrypt*   | GPU |      | CPU |          |
 
-| Unknow |
-| ------ |
-| Lyra2RE|
-| WhirlpoolX |
-| Axiom |
-| ScryptJaneNf16 |
-| Blacke256r8vnl |
-| Hodl |
-| Skunk |
+| Unknow | Nicehash |
+| ------ | -------- |
+| Lyra2RE | Nicehash |
+| WhirlpoolX | Nicehash |
+| Axiom | Nicehash |
+| ScryptJaneNf16 | Nicehash |
+| Blacke256r8vnl | Nicehash |
+| Hodl | Nicehash |
+| Skunk | Nicehash |
 
 Remark:
 - CryptoNight, Pascal, etc - not GPU becouse not effective for him. Need using ASIC.
