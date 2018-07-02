@@ -9,7 +9,7 @@ For discussion use discord: https://discord.gg/ZcXecvA
 
 | Algo        | GPU | ASIC | CPU | NiceHash |
 | ----        | --- | ---- | --- | -------- |
-| Equihash    | GPU |      |     | NiceHash |
+| Equihash    | GPU | ASIC |     | NiceHash |
 | Ethash      | GPU |      |     | NiceHash |
 | DaggerHashimoto | GPU |  |     | NiceHash |
 | Blake2s     | GPU |      |     | NiceHash |
@@ -71,5 +71,5 @@ For discussion use discord: https://discord.gg/ZcXecvA
 
 Remark:
 - CryptoNight, Pascal, etc - not GPU becouse not effective for him. Need using ASIC.
-- Equihash, Ethash/DaggerHashimoto has ASIC, but at this moment ASICs not in very active works.
+- Ethash/DaggerHashimoto has ASIC, but at this moment ASICs not in very active works.
 
