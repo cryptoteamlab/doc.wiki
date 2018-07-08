@@ -42,6 +42,7 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | Scrypt      |     | ASIC |     | NiceHash |
 | Skein       |     | ASIC |     |          |
 | Lbry        |     | ASIC |     |          |
+| Myriad-Groestl, Myr-Groestl |  | ASIC |     |          |
 | Nist5       |     | ASIC |     | NiceHash |
 | Pascal      |     | ASIC |     |          |
 | Quark       |     | ASIC |     | NiceHash |
@@ -72,4 +73,4 @@ For discussion use discord: https://discord.gg/ZcXecvA
 Remark:
 - CryptoNight, Pascal, etc - not GPU becouse not effective for him. Need using ASIC.
 - Ethash/DaggerHashimoto has ASIC, but at this moment ASICs not in very active works.
-
+- Myriad-Groestl: https://whattomine.com/coins/49-xmy-myr-groestl , https://ru.wikipedia.org/wiki/Gr%C3%B8stl
