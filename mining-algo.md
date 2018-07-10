@@ -71,6 +71,7 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | Hodl | | Nicehash |
 | Skunk | | Nicehash |
 | TriHash | | |
+| JIDVEI | | |
 
 Remark:
 - CryptoNight, Pascal, etc - not GPU becouse not effective for him. Need using ASIC.
