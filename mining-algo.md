@@ -69,6 +69,7 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | Blacke256r8vnl | | Nicehash |
 | Hodl | | Nicehash |
 | Skunk | | Nicehash |
+| TriHash | | |
 
 Remark:
 - CryptoNight, Pascal, etc - not GPU becouse not effective for him. Need using ASIC.
