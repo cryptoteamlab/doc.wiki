@@ -19,7 +19,7 @@ For discussion use discord: https://discord.gg/ZcXecvA
 | CryptoNight-Heavy | GPU | |    | NiceHash |
 | CryptoNight-* | GPU |    |     |          |
 | Equihash-BTG | GPU |     |     |          |
-| Keccak      | GPU |      |     |          |
+| Keccak      | GPU |      |     | NiceHash |
 | Lyra2REv2   | GPU |      |     |          |
 | Lyra2v2     | GPU |      |     | NiceHash |
 | Lyra2z      | GPU |      |     | NiceHash |
