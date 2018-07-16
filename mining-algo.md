@@ -8,6 +8,7 @@ Rule of auto rating: https://github.com/cryptoteamlab/doc/wiki/rules-auto-forum
 For discussion use discord: https://discord.gg/ZcXecvA
 
 Effective GPU/ASIC is IMHO and you can write self opinion about GPU/ASIC for algo in our discord.
+When column "Effective GPU/ASIC" will full - we add info about GPU/ASIC in info for coins.
 
 | Algo        | GPU | ASIC | CPU | NiceHash | Effective (IMHO) GPU/ASIC |
 | ----        | --- | ---- | --- | -------- | ------------------------- |
