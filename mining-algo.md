@@ -12,7 +12,7 @@ Effective GPU/ASIC is IMHO and you can write self opinion about GPU/ASIC for alg
 | Algo        | GPU | ASIC | CPU | NiceHash | Effective (IMHO) GPU/ASIC |
 | ----        | --- | ---- | --- | -------- | ------------------------- |
 | Equihash    | GPU | ASIC |     | NiceHash | ASIC-Z9MINI/Z9 |
-| Ethash, DaggerHashimoto | GPU |      |     | NiceHash | GTX1050/1060/1070 GTX1080/1080ti* RX460/470/480/580 VEGA56/64 |
+| Ethash, DaggerHashimoto | GPU |      |     | NiceHash | GTX1050/1060/1070 GTX1080/1080ti* RX460/470/480/570/580 VEGA56/64 |
 | Blake2s     | GPU |      |     | NiceHash | |
 | c11         | GPU |      |     |          | |
 | CryptoNight-V7 | GPU |    |     | NiceHash | |
