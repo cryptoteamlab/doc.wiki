@@ -11,41 +11,18 @@ The graph allows you to determine the ratio POW/POS/etc and the volume of coins 
 
 Example of calculated graphs by parameters:
 
-[[https://github.com/cryptoteamlab/doc/blob/master/images/coins/graph/avo1.jpg]]
-[[https://github.com/cryptoteamlab/doc/blob/master/images/coins/graph/avo2.jpg]]
+[[https://github.com/cryptoteamlab/doc/blob/master/images/coins/graph/cmd.jpg]]
 
-`ann=https://bitcointalk.org/index.php?topic=4917592.0`
-`ticker=AVO`
-`algo=Xevan`
-`author=CT_Ilya`
-`mn=1000`
-`mnprice=0.13`
-`blocktime=60`
-`premine=350000`
-`blockpow=2..500 2`
-`blockpow=501..1500 0.75`
-`blockmn=501..1500 2.25`
-`blockpow=1501..2000 2`
-`blockmn=1501..2000 6`
-`blockpow=2001..5000 4.75`
-`blockmn=2001..5000 14.25`
-`blockpow=5001..6000 2.5`
-`blockmn=5001..6000 7.5`
-`blockpow=6001..10000 1.25`
-`blockmn=6001..10000 3.75`
-`blockpow=10001..15000 0.25`
-`blockmn=10001..15000 0.75`
-`blockpow=15001..20000 2`
-`blockmn=15001..20000 6`
-`blockpow=15001..20000 2`
-`blockmn=15001..20000 6`
-`blockpow=20001..30000 0.75`
-`blockmn=20001..30000 2.25`
-`blockpow=30001..50000 2.25`
-`blockmn=30001..50000 6.75`
-`rentalprice=0.00005000`
-`rentalunit=Mh`
-`rentalremark=avg_price_from_RigRental`
+`ann=https://bitcointalk.org/index.php?topic=4868687`
+`ticker=CMD`
+`mn=20000`
+`supply=230000000`
+`premineproc=3`
+`blocktime=180`
+`blockpow=1..10000 5`
+`blockmn=1..10000 20`
+`blockpos=10001.. 5`
+`blockmn=10001.. 20`
 
 > Other examples see on bottom of article.
 
@@ -235,18 +212,41 @@ Remark for rental.
 
 ## Examples (Part 2)
 
-[[https://github.com/cryptoteamlab/doc/blob/master/images/coins/graph/cmd.jpg]]
+[[https://github.com/cryptoteamlab/doc/blob/master/images/coins/graph/avo1.jpg]]
+[[https://github.com/cryptoteamlab/doc/blob/master/images/coins/graph/avo2.jpg]]
 
-`ann=https://bitcointalk.org/index.php?topic=4868687`
-`ticker=CMD`
-`mn=20000`
-`supply=230000000`
-`premineproc=3`
-`blocktime=180`
-`blockpow=1..10000 5`
-`blockmn=1..10000 20`
-`blockpos=10001.. 5`
-`blockmn=10001.. 20`
+`ann=https://bitcointalk.org/index.php?topic=4917592.0`
+`ticker=AVO`
+`algo=Xevan`
+`author=CT_Ilya`
+`mn=1000`
+`mnprice=0.13`
+`blocktime=60`
+`premine=350000`
+`blockpow=2..500 2`
+`blockpow=501..1500 0.75`
+`blockmn=501..1500 2.25`
+`blockpow=1501..2000 2`
+`blockmn=1501..2000 6`
+`blockpow=2001..5000 4.75`
+`blockmn=2001..5000 14.25`
+`blockpow=5001..6000 2.5`
+`blockmn=5001..6000 7.5`
+`blockpow=6001..10000 1.25`
+`blockmn=6001..10000 3.75`
+`blockpow=10001..15000 0.25`
+`blockmn=10001..15000 0.75`
+`blockpow=15001..20000 2`
+`blockmn=15001..20000 6`
+`blockpow=15001..20000 2`
+`blockmn=15001..20000 6`
+`blockpow=20001..30000 0.75`
+`blockmn=20001..30000 2.25`
+`blockpow=30001..50000 2.25`
+`blockmn=30001..50000 6.75`
+`rentalprice=0.00005000`
+`rentalunit=Mh`
+`rentalremark=avg_price_from_RigRental`
 
 [[https://github.com/cryptoteamlab/doc/blob/master/images/coins/graph/linc.jpg]]
 
